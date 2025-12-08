@@ -62,9 +62,7 @@ Each notebook generally follows this template:
 5. Evaluation  
 6. Insights & conclusions  
 
-This structure makes the repo **universal and scalable** even as new projects are added.
 
----
 
 ## 🛠️ Tech Stack & Libraries
 
