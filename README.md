@@ -111,5 +111,5 @@ Maintained by **Shubham** (`ss159-shubham`)
 
 Feel free to reach out for collaboration.
 
-#### [Linkedin](www.linkedin.com/in/shubham-singh-3203b98b)
+#### [Linkedin](https://www.linkedin.com/in/shubham-singh-3203b98b)
 #### [Kaggle](https://www.kaggle.com/shubhamss159)
